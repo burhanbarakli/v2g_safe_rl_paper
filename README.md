@@ -53,6 +53,7 @@ sapmalar `RUN_NOTES_TR.md` içinde.
 | `gonderim_checkpoints_joint_2026-11-11.zip` | 144 MB | Tanı çalışmaları `attn_joint`, `attn_jbox`, `attn_jres2`, `attn_jres3`, `attn_gjoint`, `attn_gres2` (`_safe_penrew`) için 10 `checkpoint_final.pt` |
 | `tuning_checkpoints_2026-11-28.zip` | 1,3 GB | Hiperparametre aramasının 84 `checkpoint_final.pt` dosyası (`code/results/tuning/<yöntem>/<ayar>/` yapısında; seçimler ve `validation.json` depoda) |
 | `makale_taslak_TR.pdf`, `ek_dosya_taslak_TR.pdf` | 0,7 MB | Makale ve ek dosyanın eski Türkçe taslak derlemeleri (güncel sürümler `paper/manuscript_tr/`, `paper/supplementary_tr/`) |
+| `v2g_extras_2026-12-07.zip` | 204 MB | Depoda ve diğer zip'lerde olmayan küçük dosyalar: değerlendirme `parts/`, `eval_runs.jsonl`, tuning koşularının `train_log.csv` / `config.yaml` / `meta.json`'u, final checkpoint'i olmayan durdurulmuş koşuların `checkpoint_last.pt`'si (`attn_jbox` s1, `attn_jres` s0, `tuning_failed_scale_lt0_20261022`), smoke çıktıları, elektrik kesintisinden kalan bozuk log yedekleri ve WSL çalıştırma betikleri ile logları (`wsl_home/v2g_run/`, `wsl_home/v2g_logs/`). Final checkpoint'i olan koşuların `checkpoint_last.pt`'si dahil değil (finalin kopyası). |
 | `SHA256SUMS.txt` | | Drive klasöründeki dosyaların SHA-256 özetleri |
 
 ### Tanı çalışması: SA-Attn cezalı ödülle (26 Ekim 2026)

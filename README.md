@@ -3,6 +3,11 @@
 Attention-Based Safe Reinforcement Learning with a Feasibility-Preserving Safety Layer for Size-Agnostic V2G
 Charging Control (çalışma başlığı). Hedef dergi: SAUCIS.
 
+> **Bu depo "ahmet v1 2026" çalışmasıdır.** Yerel çalışma klasörünün adı `ahmet v1 2026` idi (Windows depo kopyası ve
+> deneylerin koştuğu WSL kopyası). Yerel kopyalar 7 Aralık 2026'da, format öncesinde silindi. Çalışmanın tamamı bu
+> depoda (kod, sonuçlar, makale) ve aşağıdaki Google Drive klasöründe (checkpoint'ler, önbellekler, ek dosyalar);
+> geri yüklemek için depoyu klonlayıp Drive'daki zip'leri depo kökünde açın.
+
 ## Klasörler
 
 | Klasör | İçerik |
